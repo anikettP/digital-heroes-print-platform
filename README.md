@@ -2,6 +2,12 @@
 
 An MVP custom web-to-print platform built from the Level 2 assignment PRD. It uses a Next.js customer storefront and a Spring Boot backend, packaged with Docker.
 
+## Live Deployment
+
+- Customer storefront: https://frontend-roan-delta-yin9ya7p5c.vercel.app
+- Production dashboard: https://frontend-roan-delta-yin9ya7p5c.vercel.app/admin
+- Spring Boot API: https://digital-heroes-api-production-01de2bff.up.railway.app/api/products
+
 ## What works now
 
 - Six seeded, parameter-driven print divisions.
