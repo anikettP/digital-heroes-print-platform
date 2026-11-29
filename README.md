@@ -68,6 +68,15 @@ npm.cmd run dev
 
 The next implementation stages are authentication/roles, Supabase/PostgreSQL, Stripe checkout, a constrained browser designer, proof-version storage, production PDF/PNG and CSV generation, customer/admin dashboards, and Vercel/API deployment. Add real deployment secrets only through environment variables; never commit them.
 
+## Deployment note
+
+Vercel can host the Next.js storefront, but it cannot host this long-running Spring Boot API directly. A working public deployment needs two services:
+
+1. Deploy `backend/` to a Java-capable host such as Render, Railway, Fly.io, or AWS.
+2. Deploy `frontend/` to Vercel with `NEXT_PUBLIC_API_URL` set to the public API URL followed by `/api`.
+
+Do not deploy the frontend until the API URL exists; otherwise product, pricing, and order calls will point to `localhost` for visitors and fail.
+
 ## GitHub
 
 Create an empty GitHub repository, then run:
