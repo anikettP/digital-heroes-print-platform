@@ -11,6 +11,16 @@ An MVP custom web-to-print platform built from the Level 2 assignment PRD. It us
 - Responsive boutique-industrial storefront.
 - Docker Compose setup and GitHub Actions build verification.
 
+## Screenshots
+
+### Customer storefront
+
+![Customer storefront](docs/screenshots/storefront.png)
+
+### Production dashboard
+
+![Production dashboard](docs/screenshots/admin-dashboard.png)
+
 ## Architecture
 
 | Area | Technology | Purpose |
