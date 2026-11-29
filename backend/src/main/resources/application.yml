@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: print-platform-api
+  datasource:
+    url: jdbc:h2:file:./data/print-platform;MODE=PostgreSQL;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+
+server:
+  error:
+    include-message: always
