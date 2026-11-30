@@ -82,7 +82,18 @@ npm.cmd run dev
 
 ## Before submission
 
-The next implementation stages are authentication/roles, Supabase/PostgreSQL, Stripe checkout, a constrained browser designer, proof-version storage, production PDF/PNG and CSV generation, customer/admin dashboards, and Vercel/API deployment. Add real deployment secrets only through environment variables; never commit them.
+The next implementation stages are server-side authentication/roles, Supabase/PostgreSQL order storage, Stripe checkout, a constrained browser designer, proof-version storage, production PDF/PNG and CSV generation, and customer/admin dashboards. Add real deployment secrets only through environment variables; never commit them.
+
+## Customer authentication
+
+Customer sign-up and login use Supabase Auth. Create a Supabase project, then add these environment variables in `frontend/.env.local` for local development and in the Vercel project settings for production:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+```
+
+In Supabase **Authentication → URL Configuration**, add the Vercel URL and `http://localhost:3000` as redirect URLs. The anon key is designed for browser use; never expose the Supabase service-role key. The storefront requires sign-in before creating an order and uses the account email.
 
 ## Deployment note
 
